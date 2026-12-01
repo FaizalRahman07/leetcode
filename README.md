@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/FaizalRahman07/leetcode/tree/master/0049-group-anagrams) |
 | [0733-flood-fill](https://github.com/FaizalRahman07/leetcode/tree/master/0733-flood-fill) |
 | [1901-find-a-peak-element-ii](https://github.com/FaizalRahman07/leetcode/tree/master/1901-find-a-peak-element-ii) |
 ## Binary Search
@@ -37,4 +38,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0733-flood-fill](https://github.com/FaizalRahman07/leetcode/tree/master/0733-flood-fill) |
 | [1901-find-a-peak-element-ii](https://github.com/FaizalRahman07/leetcode/tree/master/1901-find-a-peak-element-ii) |
+## Hash Table
+|  |
+| ------- |
+| [0049-group-anagrams](https://github.com/FaizalRahman07/leetcode/tree/master/0049-group-anagrams) |
+## String
+|  |
+| ------- |
+| [0049-group-anagrams](https://github.com/FaizalRahman07/leetcode/tree/master/0049-group-anagrams) |
+## Sorting
+|  |
+| ------- |
+| [0049-group-anagrams](https://github.com/FaizalRahman07/leetcode/tree/master/0049-group-anagrams) |
 <!---LeetCode Topics End-->
