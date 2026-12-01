@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/FaizalRahman07/leetcode/tree/master/0049-group-anagrams) |
+| [0412-fizz-buzz](https://github.com/FaizalRahman07/leetcode/tree/master/0412-fizz-buzz) |
 ## Sorting
 |  |
 | ------- |
@@ -60,4 +61,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0226-invert-binary-tree](https://github.com/FaizalRahman07/leetcode/tree/master/0226-invert-binary-tree) |
+## Math
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/FaizalRahman07/leetcode/tree/master/0412-fizz-buzz) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/FaizalRahman07/leetcode/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
