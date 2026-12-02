@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/FaizalRahman07/leetcode/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/FaizalRahman07/leetcode/tree/master/0226-invert-binary-tree) |
 | [0733-flood-fill](https://github.com/FaizalRahman07/leetcode/tree/master/0733-flood-fill) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/FaizalRahman07/leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 ## Graph Theory
 |  |
 | ------- |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/FaizalRahman07/leetcode/tree/master/0049-group-anagrams) |
 | [0215-kth-largest-element-in-an-array](https://github.com/FaizalRahman07/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0733-flood-fill](https://github.com/FaizalRahman07/leetcode/tree/master/0733-flood-fill) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/FaizalRahman07/leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1901-find-a-peak-element-ii](https://github.com/FaizalRahman07/leetcode/tree/master/1901-find-a-peak-element-ii) |
 ## Binary Search
 |  |
@@ -42,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0733-flood-fill](https://github.com/FaizalRahman07/leetcode/tree/master/0733-flood-fill) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/FaizalRahman07/leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1901-find-a-peak-element-ii](https://github.com/FaizalRahman07/leetcode/tree/master/1901-find-a-peak-element-ii) |
 ## Hash Table
 |  |
