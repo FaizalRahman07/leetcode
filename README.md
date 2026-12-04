@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/FaizalRahman07/leetcode/tree/master/0088-merge-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/FaizalRahman07/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0416-partition-equal-subset-sum](https://github.com/FaizalRahman07/leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0682-baseball-game](https://github.com/FaizalRahman07/leetcode/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/FaizalRahman07/leetcode/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/FaizalRahman07/leetcode/tree/master/0733-flood-fill) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/FaizalRahman07/leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/FaizalRahman07/leetcode/tree/master/0412-fizz-buzz) |
+| [0682-baseball-game](https://github.com/FaizalRahman07/leetcode/tree/master/0682-baseball-game) |
 ## Linked List
 |  |
 | ------- |
@@ -137,4 +139,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0724-find-pivot-index](https://github.com/FaizalRahman07/leetcode/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/FaizalRahman07/leetcode/tree/master/1480-running-sum-of-1d-array) |
+## Stack
+|  |
+| ------- |
+| [0682-baseball-game](https://github.com/FaizalRahman07/leetcode/tree/master/0682-baseball-game) |
 <!---LeetCode Topics End-->
