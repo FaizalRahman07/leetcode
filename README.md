@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/FaizalRahman07/leetcode/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/FaizalRahman07/leetcode/tree/master/0140-word-break-ii) |
 | [0146-lru-cache](https://github.com/FaizalRahman07/leetcode/tree/master/0146-lru-cache) |
+| [0451-sort-characters-by-frequency](https://github.com/FaizalRahman07/leetcode/tree/master/0451-sort-characters-by-frequency) |
 ## String
 |  |
 | ------- |
@@ -68,12 +69,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/FaizalRahman07/leetcode/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/FaizalRahman07/leetcode/tree/master/0140-word-break-ii) |
 | [0412-fizz-buzz](https://github.com/FaizalRahman07/leetcode/tree/master/0412-fizz-buzz) |
+| [0451-sort-characters-by-frequency](https://github.com/FaizalRahman07/leetcode/tree/master/0451-sort-characters-by-frequency) |
 ## Sorting
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/FaizalRahman07/leetcode/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/FaizalRahman07/leetcode/tree/master/0088-merge-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/FaizalRahman07/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0451-sort-characters-by-frequency](https://github.com/FaizalRahman07/leetcode/tree/master/0451-sort-characters-by-frequency) |
 ## Tree
 |  |
 | ------- |
@@ -116,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/FaizalRahman07/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0451-sort-characters-by-frequency](https://github.com/FaizalRahman07/leetcode/tree/master/0451-sort-characters-by-frequency) |
 ## Quickselect
 |  |
 | ------- |
@@ -169,4 +173,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0140-word-break-ii](https://github.com/FaizalRahman07/leetcode/tree/master/0140-word-break-ii) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/FaizalRahman07/leetcode/tree/master/0451-sort-characters-by-frequency) |
+## Counting
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/FaizalRahman07/leetcode/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
