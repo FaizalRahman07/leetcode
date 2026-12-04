@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/FaizalRahman07/leetcode/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/FaizalRahman07/leetcode/tree/master/0049-group-anagrams) |
+| [0088-merge-sorted-array](https://github.com/FaizalRahman07/leetcode/tree/master/0088-merge-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/FaizalRahman07/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0416-partition-equal-subset-sum](https://github.com/FaizalRahman07/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0724-find-pivot-index](https://github.com/FaizalRahman07/leetcode/tree/master/0724-find-pivot-index) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/FaizalRahman07/leetcode/tree/master/0049-group-anagrams) |
+| [0088-merge-sorted-array](https://github.com/FaizalRahman07/leetcode/tree/master/0088-merge-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/FaizalRahman07/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 ## Tree
 |  |
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/FaizalRahman07/leetcode/tree/master/0088-merge-sorted-array) |
 | [0876-middle-of-the-linked-list](https://github.com/FaizalRahman07/leetcode/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
