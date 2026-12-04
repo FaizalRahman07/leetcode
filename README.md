@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/FaizalRahman07/leetcode/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/FaizalRahman07/leetcode/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/FaizalRahman07/leetcode/tree/master/0088-merge-sorted-array) |
+| [0139-word-break](https://github.com/FaizalRahman07/leetcode/tree/master/0139-word-break) |
 | [0215-kth-largest-element-in-an-array](https://github.com/FaizalRahman07/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0416-partition-equal-subset-sum](https://github.com/FaizalRahman07/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0682-baseball-game](https://github.com/FaizalRahman07/leetcode/tree/master/0682-baseball-game) |
@@ -56,11 +57,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/FaizalRahman07/leetcode/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/FaizalRahman07/leetcode/tree/master/0049-group-anagrams) |
+| [0139-word-break](https://github.com/FaizalRahman07/leetcode/tree/master/0139-word-break) |
 | [0146-lru-cache](https://github.com/FaizalRahman07/leetcode/tree/master/0146-lru-cache) |
 ## String
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/FaizalRahman07/leetcode/tree/master/0049-group-anagrams) |
+| [0139-word-break](https://github.com/FaizalRahman07/leetcode/tree/master/0139-word-break) |
 | [0412-fizz-buzz](https://github.com/FaizalRahman07/leetcode/tree/master/0412-fizz-buzz) |
 ## Sorting
 |  |
@@ -117,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0139-word-break](https://github.com/FaizalRahman07/leetcode/tree/master/0139-word-break) |
 | [0416-partition-equal-subset-sum](https://github.com/FaizalRahman07/leetcode/tree/master/0416-partition-equal-subset-sum) |
 ## Knapsack Problem
 |  |
@@ -143,4 +147,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/FaizalRahman07/leetcode/tree/master/0682-baseball-game) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/FaizalRahman07/leetcode/tree/master/0139-word-break) |
+## Memoization
+|  |
+| ------- |
+| [0139-word-break](https://github.com/FaizalRahman07/leetcode/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/FaizalRahman07/leetcode/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
