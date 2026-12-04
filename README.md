@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/FaizalRahman07/leetcode/tree/master/0049-group-anagrams) |
+| [0067-add-binary](https://github.com/FaizalRahman07/leetcode/tree/master/0067-add-binary) |
 | [0139-word-break](https://github.com/FaizalRahman07/leetcode/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/FaizalRahman07/leetcode/tree/master/0140-word-break-ii) |
 | [0412-fizz-buzz](https://github.com/FaizalRahman07/leetcode/tree/master/0412-fizz-buzz) |
@@ -90,10 +91,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/FaizalRahman07/leetcode/tree/master/0067-add-binary) |
 | [0412-fizz-buzz](https://github.com/FaizalRahman07/leetcode/tree/master/0412-fizz-buzz) |
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/FaizalRahman07/leetcode/tree/master/0067-add-binary) |
 | [0412-fizz-buzz](https://github.com/FaizalRahman07/leetcode/tree/master/0412-fizz-buzz) |
 | [0682-baseball-game](https://github.com/FaizalRahman07/leetcode/tree/master/0682-baseball-game) |
 ## Linked List
@@ -181,4 +184,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/FaizalRahman07/leetcode/tree/master/0451-sort-characters-by-frequency) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/FaizalRahman07/leetcode/tree/master/0067-add-binary) |
 <!---LeetCode Topics End-->
