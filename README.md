@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/FaizalRahman07/leetcode/tree/master/0049-group-anagrams) |
 | [0215-kth-largest-element-in-an-array](https://github.com/FaizalRahman07/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0416-partition-equal-subset-sum](https://github.com/FaizalRahman07/leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0724-find-pivot-index](https://github.com/FaizalRahman07/leetcode/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/FaizalRahman07/leetcode/tree/master/0733-flood-fill) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/FaizalRahman07/leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1480-running-sum-of-1d-array](https://github.com/FaizalRahman07/leetcode/tree/master/1480-running-sum-of-1d-array) |
@@ -131,5 +132,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/FaizalRahman07/leetcode/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/FaizalRahman07/leetcode/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
